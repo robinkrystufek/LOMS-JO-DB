@@ -16,7 +16,7 @@ This repository hosts the interactive online database of experimentally reported
   </a>
 </p>
 
-The database integrates tightly with the LOMS [Judd–Ofelt analysis suite][jo], enabling cross-validation of calculated results against published datasets.
+The database integrates tightly with the LOMS [Judd–Ofelt analysis suite][jo], enabling cross-validation of calculated results against published datasets. The LOMS Judd–Ofelt database is described and documented in our publication: [J. Hrabovsky, R. Krystufek, P. Varak, *Sci. Data* (2026)](https://doi.org/10.1038/s41597-026-08025-1 "LOMS.cz: An open dynamic database of Judd-Ofelt spectroscopic parameters for rare-earth-doped materials").
 
 ## Features
 
